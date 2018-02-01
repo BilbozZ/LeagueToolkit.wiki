@@ -6,7 +6,7 @@
 |[Metadata](#metadata)             |[Metadata](#metadata)|     |
 |ushort * IndexCount               |ushort[]             |     |
 |float[3] * VertexCount            |float[3][]           |     |
-|Unknown1                          |float[2] or ulong    |     |
+|Unknown1                          |uint[2] or ulong     |     |
 |Unknown2                          |float or uint        |     |
 ## Header
 |Field        |Type|Size|Notes                           |
