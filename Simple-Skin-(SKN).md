@@ -5,7 +5,7 @@
 |[Submesh](#submesh) * SubmeshCount|[Submesh[]](#submesh)|     |
 |[Metadata](#metadata)             |[Metadata](#metadata)|     |
 |ushort * IndexCount               |ushort[]             |     |
-|float[3] * VertexCount            |float[3][]           |     |
+|float[3] * VertexCount            |List<float[3]>       |     |
 |Unknown1                          |uint[2] or ulong     |     |
 |Unknown2                          |float or uint        |     |
 ## Header
