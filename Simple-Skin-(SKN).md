@@ -1,13 +1,13 @@
 # Simple Skin
-|Field                             |Type                 |Notes|
-|-------------                     |----                 |-----|
-|[Header](#header)                 |[Header](#header)    |     |
-|[Submesh](#submesh) * SubmeshCount|[Submesh[]](#submesh)|     |
-|[Metadata](#metadata)             |[Metadata](#metadata)|     |
-|ushort * IndexCount               |ushort[]             |     |
-|float[3] * VertexCount            |List<float[3]>       |     |
-|Unknown1                          |uint[2] or ulong     |     |
-|Unknown2                          |float or uint        |     |
+|Field                |Type                       |Notes|
+|---------------------|---------------------------------|-----|
+|[Header](#header)    |[Header](#header)                |     |
+|Submeshes            |[Submesh[SubmeshCount]](#submesh)|     |
+|[Metadata](#metadata)|[Metadata](#metadata)            |     |
+|Indices              |ushort[IndexCount]               |     |
+|Vertices             |List<float[3]>(VertexCount)      |     |
+|Unknown1             |uint[2] or ulong                 |     |
+|Unknown2             |float or uint                    |     |
 ## Header
 |Field        |Type|Size|Notes                           |
 |-------------|----|----|--------------------------------|
