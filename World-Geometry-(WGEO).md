@@ -1,5 +1,9 @@
 # World Geometry (WGEO)
-
+|Field          |Type                               |Size                                                      |Notes|
+|---------------|-----------------------------------|----------------------------------------------------------|-----|
+|Header         |[Header](#header)                  |16                                                        |     |
+|Meshes         |[Mesh](#mesh)[MeshCount]           |372 + (VertexCount * 20 + IndexCount * (2 or 4)) * MeshCount|   |
+|Bucket Geometry|[Bucket Geometry](#bucket-geometry)|44 + (VertexCount * 12) + (IndexCount * 2) + ((BucketsPerSide * BucketsPerSide * 20)) |Present only in V5|
 
 ## Header
 |Field     |Type   |Size  |Notes                                                                             |
