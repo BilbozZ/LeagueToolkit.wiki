@@ -5,7 +5,7 @@
 |Field     |Type   |Size  |Notes                                                                             |
 |----------|-------|------|----------------------------------------------------------------------------------|
 |Magic     |char[4]|4     |"WGEO"                                                                            |
-|Version   |uint   |4     |4 or 5                                                                            |
+|Version   |uint   |4     |3, 4 or 5                                                                            |
 |Mesh Count|uint   |4     |Mesh count of the whole world geometry                                            |
 |Face Count|uint   |4     |Face count of the whole world geometry (Should be the sum of all mesh index counts divided by  3)|
 
