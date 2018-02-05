@@ -17,9 +17,9 @@
 |Bounding Sphere|Position: float[3], Radius: float|16                   |Bounding Sphere of this mesh                |
 |Bounding Box   |Min: float[3], Max: float[3]     |24                   |Bounding Box of this mesh                   |
 |Vertex Count   |uint                             |4                    |Vertex count of this mesh                   |
-|Index Count    |uint                             |4                    |Index count of this mesh. ![](https://i.imgur.com/BokzSLB.png) If Index Count is <= 65536 then indices are ushort, otherwise they are uint.    |
+|Index Count    |uint                             |4                    |Index count of this mesh. ![](https://i.imgur.com/VSj8Z4M.png)If Index Count is <= 65536 then indices are `ushort`, otherwise they are `uint`.|
 |Vertices       |List<[Vertex](#vertex)>          |Vertex Count * 20    |                                            |
-|Indices        |uint[]                           |Index Count * 2 or 4 |                                            |
+|Indices        |ushort[] or uint[]               |Index Count * 2 or 4 |                                            |
 
 ## Vertex
 |Field   |Type    |Size|
@@ -28,7 +28,33 @@
 |UV      |float[2]|8   |
 
 ## Bucket Geometry
+|Field           |Type                                             |Size                               |Notes|
+|----------------|-------------------------------------------------|-----------------------------------|-----|
+|MinX            |float                                            |4                                  |     |
+|MinZ            |float                                            |4                                  |   
+|MaxX            |float                                            |4                                  |   
+|MaxZ            |float                                            |4                                  |   
+|CenterX         |float                                            |4                                  |X coordinate of the center of this bucket geometry| 
+|CenterZ         |float                                            |4                                  |Y coordinate of the center of this bucket geometry|   
+|MinY            |float                                            |4                                  |Min Y coordinate of the Bounding Box of this bucket geometry|  
+|MaxY            |float                                            |4                                  |Max Y coordinate of the Bounding Box of this bucket geometry|   
+|Buckets Per Side|uint                                             |4                                  |Bucket Grid resolution                |   
+|Vertex Count    |uint                                             |4                                  |Vertex Count of this Bucket geometry   |   
+|Index Count     |uint                                             |4                                  |Index Count of this Bucket geometry      |
+|Vertices        |List<float[3]>                                   |Vertex Count * 12                  |Vertices of this Bucket geometry      |
+|Indices         |ushort[]                                         |Index Count * 2                    |Indices of this geometry             |
+|Bucket Grid     |[Bucket](#bucket)[BucketsPerSide][BucketsPerSide]|Buckets Per Side * Buckets Per Side|Bucket Grid which contains bucket data|
+
+
+
+
+## Bucket
 |Field|Type|Size|Notes|
 |-----|----|----|-----|
-|     |    |    |     |
+
+
+
+
+
+
 
