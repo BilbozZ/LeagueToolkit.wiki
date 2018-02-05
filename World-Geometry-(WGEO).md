@@ -30,31 +30,30 @@
 ## Bucket Geometry
 |Field           |Type                                             |Size                               |Notes|
 |----------------|-------------------------------------------------|-----------------------------------|-----|
-|MinX            |float                                            |4                                  |     |
-|MinZ            |float                                            |4                                  |   
-|MaxX            |float                                            |4                                  |   
-|MaxZ            |float                                            |4                                  |   
-|CenterX         |float                                            |4                                  |X coordinate of the center of this bucket geometry| 
-|CenterZ         |float                                            |4                                  |Y coordinate of the center of this bucket geometry|   
+|MinX            |float                                            |4                                  |Min X coordinate of the Bounding Box of this bucket geometry|
+|MinZ            |float                                            |4                                  |Min Z coordinate of the Bounding Box of this bucket geometry|   
+|MaxX            |float                                            |4                                  |Max X coordinate of the Bounding Box of this bucket geometry|   
+|MaxZ            |float                                            |4                                  |Max Z coordinate of the Bounding Box of this bucket geometry|   
+|CenterX         |float                                            |4                                  |X coordinate of the center of this bucket geometry                 | 
+|CenterZ         |float                                            |4                                  |Y coordinate of the center of this bucket geometry                 |   
 |MinY            |float                                            |4                                  |Min Y coordinate of the Bounding Box of this bucket geometry|  
 |MaxY            |float                                            |4                                  |Max Y coordinate of the Bounding Box of this bucket geometry|   
-|Buckets Per Side|uint                                             |4                                  |Bucket Grid resolution                |   
-|Vertex Count    |uint                                             |4                                  |Vertex Count of this Bucket geometry   |   
-|Index Count     |uint                                             |4                                  |Index Count of this Bucket geometry      |
-|Vertices        |List<float[3]>                                   |Vertex Count * 12                  |Vertices of this Bucket geometry      |
-|Indices         |ushort[]                                         |Index Count * 2                    |Indices of this geometry             |
+|Buckets Per Side|uint                                             |4                                  |Bucket Grid resolution                                            |   
+|Vertex Count    |uint                                             |4                                  |Vertex Count of this Bucket geometry                               |   
+|Index Count     |uint                                             |4                                  |Index Count of this Bucket geometry                                  |
+|Vertices        |List<float[3]>                                   |Vertex Count * 12                  |Vertices of this Bucket geometry                                  |
+|Indices         |ushort[]                                         |Index Count * 2                    |Indices of this geometry                                         |
 |Bucket Grid     |[Bucket](#bucket)[BucketsPerSide][BucketsPerSide]|Buckets Per Side * Buckets Per Side|Bucket Grid which contains bucket data|
 
-
-
-
 ## Bucket
-|Field|Type|Size|Notes|
-|-----|----|----|-----|
-
-
-
-
+|Field                  |Type  |Size|
+|-----------------------|------|----|
+|Max Stick Out X        |float |4   |
+|Max Stick Out Y        |float |4   |
+|Start Index            |uint  |4   |
+|Base Vertex            |uint  |4   |
+|Inside Face Count      |ushort|2   |
+|Sticking Out Face Count|ushort|2   |
 
 
 
