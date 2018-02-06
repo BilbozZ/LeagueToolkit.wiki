@@ -18,5 +18,16 @@
 
 ## Object Type
 
-|Enum     |Type                      |Size|Notes|
-|---------|--------------------------|----|-----|
+|Enum : ushort|Notes|
+|-------------|-----|
+|Barrack Spawn|This type of object represents a point where minions spawn               |
+|Nexus Spawn  |This type of object represents a point where players spawn               |
+|Level Size   |This type of object represents the size of a map                         |
+|Barrack      |This type of object represents an inhibtior                              |
+|Nexus        |This type of object represents a nexus                                   |
+|Turret       |This type of object represents a turret                                  |
+|Shop         |This type of object represents a shop                                    |
+|Lake         |                                                                         |
+|Nav          |This type of object represents a navigation waypoint for minions         |
+|Info         |This type of object represents an arbitary object which holds information|
+|Level Prop   |This type of object represents a level prop                              |
