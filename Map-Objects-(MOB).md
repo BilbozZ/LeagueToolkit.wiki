@@ -1,7 +1,16 @@
 # Map Objects (MOB)
-|Field|Type|Size|Notes|
-|-----|----|----|-----|
+|Field      |Type               |Size             |
+|-----------|-------------------|-----------------|
+|Header     |[Header](#header)  |16               |
+|Objects    |[Object](#object)[]|ObjectCount * 108|
 
+## Header
+|Field      |Type   |Size|Notes |
+|-----------|-------|----|------|
+|Magic      |char[4]|4   |"OPAM"|
+|Version    |uint   |4   |2     |
+|ObjectCount|uint   |4   |      |
+|Padding    |uint   |4   |      |
 
 ## Object
 |Field    |Type                      |Size|Notes|
