@@ -15,14 +15,14 @@
 ## Object
 |Field    |Type                      |Size|Notes|
 |---------|--------------------------|----|-----|
-|Name     |char[60]                  |60  ||
+|Name     |char[60]                  |60  |Name of this Map Object|
 |Padding  |ushort                    |2   ||
-|Type     |[ObjectType](#object-type)|2   ||
-|Position |float[3]                  |12  ||
-|Rotation |float[3]                  |12  ||
-|Scale    |float[3]                  |12  ||
-|Reserved1|float[3]                  |12  ||
-|Reserved2|float[3]                  |12  ||
+|Type     |[ObjectType](#object-type)|2   |Type of this Map Object|
+|Position |float[3]                  |12  |Position of this Map Object (Where it is located on the map)|
+|Rotation |float[3]                  |12  |Rotation of this Map Object|
+|Scale    |float[3]                  |12  |Non-Uniform Scale of this Map Object|
+|Reserved1|float[3]                  |12  |Reserved Vector for additional data of this Map Object (Healthbar location for Barrack Object Type)|
+|Reserved2|float[3]                  |12  ||Reserved Vector for additional data of this Map Object|
 |Padding  |uint                      |4   ||
 
 ## Object Type
