@@ -1,4 +1,4 @@
-# Simple Skin
+# Simple Skin (SKN)
 |Field                |Type                       |Notes|
 |---------------------|---------------------------------|-----|
 |[Header](#header)    |[Header](#header)                |     |
